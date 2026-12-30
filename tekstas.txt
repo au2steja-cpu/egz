@@ -1,0 +1,42 @@
+Biblioteka, kuri niekada neužsidaro
+
+Kiekvienas miestas turi vietą, apie kurią gyventojai kalba su šiluma. Vieniems tai parkas prie upės, kitiems sena turgaus aikštė, o mums tokia vieta visada buvo biblioteka. Ji stovi ramioje gatvėje, tarp mokyklos ir kepyklos, todėl rytais prie jos durų kvepia šviežia duona. Pastatas nėra didelis: du aukštai, platūs langai, raudonų plytų siena ir senas kaštonas kieme. Tačiau viduje telpa daugiau istorijų, negu žmogus spėtų perskaityti per visą gyvenimą.
+Pirmą kartą į biblioteką atėjau būdamas suaugęs, kai persikėliau į naują butą ir dar neturėjau interneto. Reikėjo išsiųsti laišką, atsispausdinti sutartį ir kažkur ramiai pasėdėti. Bibliotekininkė parodė laisvą kompiuterį, paaiškino, kaip veikia spausdintuvas, ir paklausė, ar nenorėčiau skaitytojo pažymėjimo. Sutikau iš mandagumo. Po savaitės grįžau su trimis knygomis, po mėnesio jau žinojau visų darbuotojų vardus.
+Šiandien biblioteka yra visai kitokia, nei daugelis įsivaizduoja. Čia ne tik lentynos ir tyla. Antrame aukšte veikia skaitmeninių įgūdžių klasė, rūsyje įrengtos dirbtuvės, o kieme vasarą rodomi filmai. Senjorai mokosi naudotis elektroniniu paštu, moksleiviai ruošia projektus, programuotojai susitinka aptarti savo kodą, o jauni tėvai atsineša mažylius į skaitymo valandėles. Kiekvienas randa savo kampą ir savo laiką.
+
+Kaip ieškoti informacijos
+
+Daug lankytojų ateina su klausimu, į kurį atsakymo nerado internete. Dažniausiai atsakymas ten yra, tik jį sunku atskirti nuo triukšmo. Bibliotekininkai pataria pradėti nuo patikimų šaltinių. Universiteto naujienas ir studijų programas galima rasti adresu https://www.vu.lt/, o trumpesnis variantas vu.lt taip pat veikia. Nacionalinės bibliotekos katalogas ir renginiai skelbiami puslapyje www.lnb.lt, ten patogu patikrinti, ar reikalinga knyga yra saugykloje. Oficialius teisės aktus verta skaityti svetainėje https://www.e-tar.lt, o ne perpasakojimuose socialiniuose tinkluose.
+Statistikos mėgėjai dažnai naudojasi portalu osp.stat.gov.lt, kuriame skelbiami duomenys apie gyventojus, kainas ir atlyginimus. Kalbos klausimais padeda vlkk.lt, o žodžių reikšmes patogu tikrinti adresu www.lkz.lt. Tiems, kurie mokosi programuoti, rekomenduojame https://en.cppreference.com/w/cpp/container/map, kur aprašytas asociatyvus konteineris, ir svetainę github.com, kurioje galima saugoti savo projektus. Yra ir senesnių puslapių, pavyzdžiui, http://info.cern.ch, primenantis, kaip atrodė pirmosios svetainės.
+Svarbu prisiminti, kad adresas dar negarantuoja kokybės. Gražus puslapis gali skleisti klaidas, o kukli svetainė gali būti labai naudinga. Todėl visada verta paklausti: kas tai parašė, kada tai parašyta ir iš kur autorius tai žino? Jei į šiuos klausimus atsakymo nėra, geriau ieškoti kito šaltinio. Ši paprasta taisyklė išgelbėjo ne vieną kursinį darbą.
+
+Dirbtuvės rūsyje
+
+Kai biblioteka paskelbė, kad rūsyje bus dirbtuvės, daug kas nusišypsojo. Kam bibliotekai lituoklis, siuvimo mašina ir trimatis spausdintuvas? Praėjo metai, ir klausimų nebeliko. Studentas čia atsispausdino detalę sugedusiam dviračiui, pensininkė pasisiuvo užuolaidas, o būrelis paauglių sukonstravo nedidelį robotą, kuris moka apvažiuoti kliūtis. Robotas kartais atsitrenkia į sieną, bet kūrėjai sako, kad tai tik laikina klaida.
+Dirbtuvėse galioja trys taisyklės. Pirma, prieš naudodamas įrankį, žmogus turi išklausyti trumpą instruktažą. Antra, po darbo vieta paliekama tvarkinga. Trečia, kas išmoko, tas padeda kitam. Būtent trečioji taisyklė pakeitė bendruomenę labiausiai. Žmonės, kurie anksčiau net nesisveikindavo, dabar kartu taiso lempas ir ginčijasi, kuris klijų tipas geresnis.
+
+Tylos valandos
+
+Žinoma, ne visiems patinka šurmulys. Todėl biblioteka įvedė tylos valandas. Ryte pirmas aukštas priklauso skaitytojams, kurie nori ramybės. Telefonai nutildomi, pokalbiai persikelia į kiemą, o prie langų sustatyti stalai greitai užsipildo. Vienas rašytojas sako, kad būtent čia parašė savo pirmąjį romaną. Jis tvirtina, kad namuose visada atsirasdavo priežastis neparašyti nė sakinio: indai, skambučiai, katinas ar šaldytuvas. Bibliotekoje šaldytuvo nėra, o katinas laukia namuose.
+Tylos valandos naudingos ir studentams per egzaminų sesiją. Prieš egzaminą salėje sunku rasti laisvą vietą. Kas nors kartojasi matematiką, kas nors derina programą, kuri veikė vakar ir neveikia šiandien. Bibliotekininkė juokauja, kad per sesiją daugiausia paklausos turi ne knygos, o rozetės.
+
+Ko mus išmokė biblioteka
+
+Per keletą metų supratau, kad biblioteka yra ne pastatas ir net ne knygų rinkinys. Tai susitarimas, kad žinios turi būti prieinamos kiekvienam, nepriklausomai nuo piniginės storio. Čia niekas neklausia, kodėl tau įdomu bitininkystė, senovės Roma ar žvaigždžių spektrai. Tiesiog padeda surasti knygą ir palinki gero skaitymo.
+Ne viskas tobula. Žiemą salėje vėsu, liftas kartais stringa, o populiarios knygos tenka laukti kelias savaites. Biudžetas mažas, todėl dalį baldų atnešė patys gyventojai. Vis dėlto kiekvieną kartą, kai svarstoma, ar miestui reikia tokios vietos, į susirinkimą ateina pilna salė žmonių. Jie pasakoja, kaip čia susirado darbą, išmoko kalbą, parašė prašymą ar tiesiog rado su kuo pasikalbėti ilgą žiemos vakarą.
+Jeigu dar nebuvote savo miesto bibliotekoje, užsukite. Pasiimkite pažymėjimą, apeikite lentynas, pasirinkite knygą vien dėl viršelio. Galbūt ji nepatiks, ir tai visai gerai. Grąžinsite, paimsite kitą ir po truputį atrasite savo autorius. Informaciją apie mūsų renginius skelbiame puslapyje biblioteka-visiems.xyz, o klausimus galite siųsti paštu info@biblioteka.lt. Durys atviros, kaštonas kieme dar auga, o iš kepyklos vis taip pat kvepia duona.
+
+Vaikų kampelis
+
+Pirmame aukšte, už žemų lentynų, įrengtas vaikų kampelis. Ten stovi spalvotos pagalvės, mažas stalas ir dėžė su pieštukais. Šeštadieniais savanoriai garsiai skaito pasakas, o vaikai piešia tai, ką išgirdo. Kartą mergaitė nupiešė drakoną su akiniais ir paaiškino, kad drakonas daug skaitė tamsoje. Piešinys iki šiol kabo ant sienos. Tėvai sako, kad po tokių valandėlių vaikai patys prašo knygos prieš miegą, nors anksčiau prašydavo tik telefono.
+Vyresni moksleiviai turi savo klubą. Jie renkasi trečiadieniais, ruošia namų darbus ir padeda jaunesniems. Niekas čia nerašo pažymių ir nebara už klaidą. Jeigu uždavinys nesiseka, kas nors atsisėda šalia ir pabando paaiškinti kitaip. Dažnai paaiškėja, kad geriausiai temą supranta tas, kuris ją pats neseniai išmoko.
+
+Archyvas ir atmintis
+
+Mažai kas žino, kad biblioteka saugo ir miesto atmintį. Atskirame kambaryje sudėtos senos nuotraukos, laiškai, mokyklų metraščiai ir vietinio laikraščio komplektai. Dalį jų atnešė gyventojai, tvarkydami senelių palėpes. Dabar savanoriai šiuos daiktus skenuoja, aprašo ir sudeda į katalogą. Darbas lėtas, nes reikia nustatyti, kas nuotraukoje, kokiais metais ji daryta ir kurioje gatvėje stovėjo fotografas.
+Vieną vakarą į archyvą užsuko pagyvenęs vyras. Jis ilgai žiūrėjo į senos dirbtuvės nuotrauką, o paskui pasakė, kad prie staklių stovi jo tėvas. Tokios akimirkos paaiškina, kodėl verta saugoti net ir iš pažiūros nereikšmingus popierius. Kas šiandien atrodo smulkmena, po penkiasdešimties metų gali tapti vieninteliu liudijimu apie žmogų, namą ar visą kvartalą.
+
+Ateities planai
+
+Kitais metais biblioteka tikisi sutvarkyti liftą, apšiltinti salę ir nupirkti daugiau kompiuterių. Gyventojai siūlo įrengti garso įrašų studiją, sėklų mainų lentyną ir įrankių nuomą. Ne visos idėjos bus įgyvendintos, tačiau kiekviena aptariama atvirai. Svarbiausia, kad vieta keistųsi kartu su žmonėmis, kurie ja naudojasi, ir kartu išliktų tokia pat svetinga, kaip pirmąją dieną.
+Kol planai svarstomi, kasdienis gyvenimas tęsiasi. Rytą kažkas grąžina knygą, per pietus studentas ieško rozetės, o vakare choras repetuoja mažojoje salėje. Bibliotekininkė užrakina duris aštuntą valandą, tačiau grąžinimo dėžė prie įėjimo veikia visą naktį. Gal todėl ir sakome, kad mūsų biblioteka niekada iki galo neužsidaro.
